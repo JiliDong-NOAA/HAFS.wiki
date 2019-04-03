@@ -33,6 +33,7 @@
    To update/modify and commit code related to HAFS github repo (vortex tracker, util etc), please see 7-8.
 ***
 5. Work on HAFS branch and keep in sync with master:
+
    $ cd sorc/xxxx.fd
 
    $ git checkout HAFS
