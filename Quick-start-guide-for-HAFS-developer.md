@@ -20,7 +20,7 @@
    $ git remote add upstream https://USER@github.com/NOAA-EMC/HAFS.git
 
    $ git remote update (update all of your branches set to track remote ones, but not merge any changes in)
-
+   $ git merge remotes/community/develop (merge upstream into local branch)
    $ git remote -v show
  
    If you want to remove the remote upstream URL:
