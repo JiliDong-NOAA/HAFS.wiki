@@ -12,3 +12,13 @@
 
 ***
 
+3. diff one file
+
+   $ git diff mybranch master -- myfile.cs
+
+or
+
+   $ git diff mybranch..master -- myfile.cs
+
+***
+
