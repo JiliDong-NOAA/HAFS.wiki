@@ -16,8 +16,8 @@
 
    $ git diff mybranch master -- myfile.cs
 
-or
-
+or       
+ 
    $ git diff mybranch..master -- myfile.cs
 
 ***
