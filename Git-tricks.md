@@ -22,3 +22,8 @@ or
 
 ***
 
+4. check which files added in a commit
+
+   $ git diff-tree --no-commit-id --name-only -r 0ea1c630
+
+***
