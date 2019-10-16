@@ -27,3 +27,21 @@
    $ git diff-tree --no-commit-id --name-only -r 0ea1c630
 
 ***
+
+5. merge upstream repository
+
+   $ git fetch upstream
+   $ git checkout master
+   $ git merge upstream/master
+
+***
+
+6. Add upstream repository
+
+   $ git remote -v
+   $ git remote add upstream https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git
+
+***
+   
+
+***
