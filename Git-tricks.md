@@ -45,4 +45,15 @@
    $ git remote add upstream https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git
 
 ***
+
+7. Get branch from another fork
+
+$ git remote add theirusername git@github.com:theirusername/reponame.git
+
+$ git fetch theirusername
+
+$ git checkout -b mynamefortheirbranch theirusername/theirbranch
+
+***
+
    
