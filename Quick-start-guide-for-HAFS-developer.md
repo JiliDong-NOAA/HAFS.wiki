@@ -4,7 +4,7 @@
 
    To get the personal fork (all branches included):
 
-   $ git clone --recursive https://USER@github.com/USER/HAFS.git
+   $ git clone https://USER@github.com/USER/HAFS.git (remove --recursive here to avoid submodule/branch issue; recursive is done in submodule update)
 
 ***
 
@@ -12,7 +12,7 @@
  
    $ git checkout develop
 
-   $ git submodule update --init --recursive --remote (update/fetch submodule: currently some of the source code/scripts from vlab are in submodules)
+   $ git submodule update --init --recursive (update/fetch submodule: remove "--remote" which will check out the latest commit for each submodule---not always desirable)
 
 ***
 3. Set upstream repository for individual fork:
