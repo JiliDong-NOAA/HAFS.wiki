@@ -56,4 +56,16 @@ $ git checkout -b mynamefortheirbranch theirusername/theirbranch
 
 ***
 
+8. remove files
+
+$ git rm files (sometimes need to add --cache to only remove the file in index---keep file locally?)
+
+remove directories
+
+$ git rm -r dir
+
+***
+
+
+
    
