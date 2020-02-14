@@ -66,6 +66,15 @@ $ git rm -r dir
 
 ***
 
+9. compare fork with remote/upstream repo
+
+first fetch upstream repo
+
+git diff HEAD..mainRepo/master
+
+***
+
+
 
 
    
