@@ -84,6 +84,12 @@ check submodule commit: "git submodule status --recursive" or in the sub-directo
 
 ***
 
+11. find commit from which branch
+
+git branch --contains <commit>
+
+***
+
 
 
 
