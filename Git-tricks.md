@@ -78,7 +78,7 @@ git diff HEAD..mainRepo/master
 
 when .gitmodule is changed, try in the sub-directory "git submodule sync", then in the same dir "git submodule update --init --recursive"
 
-check submodule commit: "git submodule status" or in the sub-directory "git submodule ls-tree". The first one show current commit, later show target commit
+check submodule commit: "git submodule status --recursive" or in the sub-directory "git ls-tree HEAD". The first one show current commit, later show target commit
 
 .gitmodule branch just for reference. submodule will check out "git add <submodule>" at the commit time 
 
