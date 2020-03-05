@@ -8,22 +8,28 @@ $ git submodule update --init --recursive
 ```
 ### 2 Create a new feature branch from support/HAFS and work on it
 
-```
 Find out the submodule(s) the user would like to work on; please refer to Hierarchical Repository Structure
 
 Now use FV3 (fv3atm) as an example:
- 
-$ cd HAFS/sorc/hafs_forecast.fd
+
+``` 
+$ cd HAFS/sorc/hafs_forecast.fd/FV3
 $ git checkout support/HAFS
 $ git pull origin support/HAFS
-$ git checkout
+$ git checkout -b feature/change_sth
 ```
+Work on this new branch by modifying/adding code
+
+### 3 Push the changes
+
+When ready to push the update/bug-fix/changes, first sync with the support/HAFS branch:
+
+``` 
+$ git checkout support/HAFS
+$ git pull origin support/HAFS
+$ git checkout feature/change_sth
+$ git merge support/HAFS
+``` 
+Now commit and push the changes
 
 
-    Fork the HAFS repository:
-
-    Navigate to https://github.com/NOAA-EMC/HAFS, locate and click on the "fork" button towards the top right of the page.
-
-    To get the personal fork (all branches included):
-
-    $ git clone https://USER@github.com/USER/HAFS.git (remove --recursive here to avoid submodule/branch issue; recursive is done in submodule update)
