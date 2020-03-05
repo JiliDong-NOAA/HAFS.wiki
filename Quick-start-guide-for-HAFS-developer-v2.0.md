@@ -1,4 +1,11 @@
-## 3 Download a Test Case
+### 1 Obtain the HAFS package:
+
+```
+% cd <working_directory>
+% wget https://ftp.emc.ncep.noaa.gov/EIB/UFS/simple-test-case.tar.gz
+% tar -zxf simple-test-case.tar.gz
+```
+
 
     Fork the HAFS repository:
 
