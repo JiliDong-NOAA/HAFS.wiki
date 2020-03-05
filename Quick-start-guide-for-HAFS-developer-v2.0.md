@@ -20,7 +20,7 @@ $ git checkout -b feature/change_sth
 ```
 Work on this new branch by modifying/adding code
 
-### 3 Push the changes
+### 3 Push the changes to remote
 
 When ready to push the update/bug-fix/changes, first sync with the support/HAFS branch:
 
@@ -32,4 +32,14 @@ $ git merge support/HAFS
 ``` 
 Now commit and push the changes
 
+``` 
+$ git add modified-files
+$ git commit -m "update message"
+$ git push origin feature/change_sth
+``` 
 
+### 4 Pull request
+
+Now it is time to do a pull request (PR) on github.com
+
+Please request merging hafs-community/feature/change_sth to hafs-community/support/HAFS through creating a pull request
