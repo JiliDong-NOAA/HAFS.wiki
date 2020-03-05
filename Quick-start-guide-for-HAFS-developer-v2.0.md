@@ -1,3 +1,4 @@
+## 3 Download a Test Case
 
     Fork the HAFS repository:
 
