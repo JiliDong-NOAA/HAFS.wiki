@@ -16,3 +16,5 @@ HAFS generally follows the authoritative repositories it forks from. Below is th
 |      └── ccpp-physics           |        [https://github.com/hafs-community/ccpp-physics.git](https://github.com/hafs-community/ccpp-physics.git)|
 |\|── stochastic_physics          |      [https://github.com/noaa-psd/stochastic_physics](https://github.com/noaa-psd/stochastic_physics)|
 |\|── WW3                        |       [https://github.com/NOAA-EMC/WW3](https://github.com/NOAA-EMC/WW3)|
+|hafs_utils.fd (UFS_UTILS)        |              [https://github.com/hafs-community/UFS_UTILS.git](https://github.com/hafs-community/UFS_UTILS.git)|
+|hafs_post.fd (EMC_post)        |              [https://github.com/hafs-community/EMC_post.git](https://github.com/hafs-community/EMC_post.git)|
