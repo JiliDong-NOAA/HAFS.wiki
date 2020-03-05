@@ -9,7 +9,10 @@ $ git submodule update --init --recursive
 ### 2 Create a new feature branch from support/HAFS and work on it
 
 ```
-Find out the submodule(s) the user would like to work on; please refer to: 
+Find out the submodule(s) the user would like to work on; please refer to Hierarchical Repository Structure
+
+Now use FV3 (fv3atm) as an example:
+ 
 $ cd HAFS/sorc/hafs_forecast.fd
 $ git checkout support/HAFS
 $ git pull origin support/HAFS
