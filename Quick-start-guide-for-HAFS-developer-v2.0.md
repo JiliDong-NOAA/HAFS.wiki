@@ -2,10 +2,20 @@
 
 ```
 % git clone https://github.com/hafs-community/HAFS.git
+$ cd HAFS
 $ git checkout develop
 $ git submodule update --init --recursive
 ```
-### 2 :
+### 2 Create a new feature branch from support/HAFS and work on it
+
+```
+Find out the submodule(s) the user would like to work on; please refer to: 
+$ cd HAFS/sorc/hafs_forecast.fd
+$ git checkout support/HAFS
+$ git pull origin support/HAFS
+$ git checkout
+```
+
 
     Fork the HAFS repository:
 
