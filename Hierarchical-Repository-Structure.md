@@ -10,9 +10,9 @@ HAFS generally follows the authoritative repositories it forks from. Below is th
 |\|── FMS                 |              [https://github.com/NOAA-GFDL/FMS](https://github.com/NOAA-GFDL/FMS) |
 |\|── NEMS                |              [https://github.com/NOAA-EMC/NEMS](https://github.com/NOAA-EMC/NEMS) |
 |      └── NCEPLIBS-pyprodutil   |       [https://github.com/NOAA-EMC/NCEPLIBS-pyprodutil](https://github.com/NOAA-EMC/NCEPLIBS-pyprodutil)|
-|\|── fv3atm                    |        [https://github.com/NOAA-EMC/fv3atm](https://github.com/NOAA-EMC/fv3atm)|
+|\|── FV3 (fv3atm)                    |        [https://github.com/hafs-community/fv3atm.git](https://github.com/hafs-community/fv3atm.git)|
 |      └── GFDL_atmos_cubed_sphere |     [https://github.com/NOAA-EMC/GFDL_atmos_cubed_sphere](https://github.com/NOAA-EMC/GFDL_atmos_cubed_sphere)|
 |      └──  ccpp-framework         |      [https://github.com/NCAR/ccpp-framework](https://github.com/NCAR/ccpp-framework)|
-|      └── ccpp-physics           |        [https://github.com/NCAR/ccpp-physics](https://github.com/NCAR/ccpp-physics)|
+|      └── ccpp-physics           |        [https://github.com/hafs-community/ccpp-physics.git](hhttps://github.com/hafs-community/ccpp-physics.git)|
 |\|── stochastic_physics          |      [https://github.com/noaa-psd/stochastic_physics](https://github.com/noaa-psd/stochastic_physics)|
 |\|── WW3                        |       [https://github.com/NOAA-EMC/WW3](https://github.com/NOAA-EMC/WW3)|
