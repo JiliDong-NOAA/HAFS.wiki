@@ -1,9 +1,7 @@
-### 1 Obtain the HAFS package:
+### 1 Obtain the HAFS package (community version):
 
 ```
-% cd <working_directory>
-% wget https://ftp.emc.ncep.noaa.gov/EIB/UFS/simple-test-case.tar.gz
-% tar -zxf simple-test-case.tar.gz
+% git clone https://github.com/hafs-community/HAFS.git
 ```
 
 
