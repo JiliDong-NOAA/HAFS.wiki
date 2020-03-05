@@ -1,3 +1,5 @@
+This is a quick guide for developers to update HAFS code and fix bugs. Currently the guide is on working on hafs-community repository directly instead of requiring developers to create a new individual fork.
+
 ### 1 Obtain the HAFS package (community version):
 
 ```
