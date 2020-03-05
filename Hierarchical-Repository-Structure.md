@@ -6,7 +6,7 @@ HAFS generally follows the authoritative repositories it forks from. Below is th
 
 | Hierarchy of repositories        |      hafs-community repo URL      |
 | :--- | :--- |
-|hafs_forecast.fd (ufs-weather-model)        |              [https://github.com/ufs-community/ufs-weather-model](https://github.com/ufs-community/ufs-weather-model)|
+|hafs_forecast.fd (ufs-weather-model)        |              [https://github.com/hafs-community/ufs-weather-model.git](https://github.com/hafs-community/ufs-weather-model.git)|
 |\|── FMS                 |              [https://github.com/NOAA-GFDL/FMS](https://github.com/NOAA-GFDL/FMS) |
 |\|── NEMS                |              [https://github.com/NOAA-EMC/NEMS](https://github.com/NOAA-EMC/NEMS) |
 |      └── NCEPLIBS-pyprodutil   |       [https://github.com/NOAA-EMC/NCEPLIBS-pyprodutil](https://github.com/NOAA-EMC/NCEPLIBS-pyprodutil)|
