@@ -2,8 +2,10 @@
 
 ```
 % git clone https://github.com/hafs-community/HAFS.git
+$ git checkout develop
+$ git submodule update --init --recursive
 ```
-
+### 2 :
 
     Fork the HAFS repository:
 
