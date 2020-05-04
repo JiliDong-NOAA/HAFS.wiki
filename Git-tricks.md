@@ -90,6 +90,26 @@ git branch --contains <commit>
 
 ***
 
+12. add/remove submodules
+
+add: git submodule add git@mygithost:billboard lib/billboard
+
+remove:
+
+1.remove section in .gitmodules
+
+2. git rm --cached lib/billboard
+
+***
+
+13. delete branch
+
+local branch: git -d <branch>
+
+remote branch: git push <remote> --delete <branch>
+
+***
+
 
 
 
